@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  color: #333;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+/* Header */
+.site-header {
+  padding: 24px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-nav a {
+  margin-left: 32px;
+  text-decoration: none;
+  color: #999;
+  font-size: 14px;
+}
+
+.main-nav a.active {
+  color: #000;
+  border-bottom: 1px solid #000;
+}
+
+/* Hero */
+.hero {
+  padding: 60px 0;
+}
+
+.hero-inner {
+  display: flex;
+  gap: 80px;
+}
+
+.hero-text {
+  width: 35%;
+}
+
+.hero-label {
+  color: #ccc;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  margin: 16px 0;
+}
+
+.hero-controls button {
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+}
+
+.hero-page {
+  margin-top: 24px;
+  color: #aaa;
+}
+
+.hero-image {
+  width: 65%;
+  position: relative;
+}
+
+.view-project {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: #fff;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+/* About */
+.about {
+  background: #f7f7f7;
+  padding: 100px 0;
+}
+
+.about-inner {
+  display: flex;
+  gap: 60px;
+}
+
+.about-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.about-images img:nth-child(3) {
+  grid-column: span 2;
+}
+
+.about-text h2 {
+  font-size: 48px;
+  color: #ccc;
+}
+
+.about-text p {
+  margin: 24px 0;
+  line-height: 1.6;
+}
+
+.btn-outline {
+  border: 1px solid #000;
+  padding: 12px 24px;
+  text-decoration: none;
+  color: #000;
+}
+
+/* Mission */
+.mission {
+  padding: 120px 0;
+}
+
+.mission h2 {
+  font-size: 48px;
+  color: #ccc;
+}
+
+.mission-grid {
+  display: flex;
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.mission-item span {
+  font-size: 120px;
+  color: #eee;
+}
+
+.mission-item p {
+  margin-top: -40px;
+  max-width: 300px;
+}
+
+/* Projects */
+.projects {
+  padding: 100px 0;
+}
+
+.projects h2 {
+  font-size: 48px;
+  color: #ccc;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.project-card {
+  position: relative;
+}
+
+.project-card.large {
+  grid-column: span 2;
+}
+
+.project-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+.projects-more {
+  text-align: right;
+  margin-top: 40px;
+}
+
+.btn-dark {
+  background: #333;
+  color: #fff;
+  padding: 14px 28px;
+  text-decoration: none;
+}
+
+/* Contact */
+.contact {
+  padding: 120px 0;
+}
+
+.contact-inner {
+  display: flex;
+  gap: 60px;
+}
+
+.contact-form h2 {
+  font-size: 48px;
+  color: #ccc;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: none;
+  background: #f2f2f2;
+}
+
+.contact-form button {
+  margin-top: 16px;
+  background: #333;
+  color: #fff;
+  padding: 14px;
+  border: none;
+}
+
+/* Footer */
+.site-footer {
+  background: #2c2c2c;
+  color: #aaa;
+  padding: 60px 0 0;
+}
+
+.footer-inner {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-column h4 {
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer-column a {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 24px 0;
+  margin-top: 40px;
+  border-top: 1px solid #444;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .hero-inner,
+  .about-inner,
+  .contact-inner,
+  .mission-grid {
+    flex-direction: column;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card.large {
+    grid-column: span 1;
+  }
+}
